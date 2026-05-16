@@ -1,0 +1,13 @@
+# Database credentials
+config.php
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Temporary migration scripts (if any remain)
+migrate_*.php
+debug_*.php
